@@ -720,3 +720,6 @@ python phase3_checks.py
 - Run times on our GPU: `phase3c.py` 20.6 min, `phase4.py --score screw` 1.2 min, `--score transistor` 5.0 min, `--report` 0.5 min.
 
 **Dataset.** `transistor/` is the transistor category of MVTec AD, © 2019 MVTec Software GmbH, CC BY-NC-SA 4.0, included unchanged (see `transistor/license.txt`); cite it as in section 11.
+
+git clone https://github.com/Sanket-Gaikwad-Polimi/Machine-Learning.git
+cd Machine-Learning
